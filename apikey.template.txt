@@ -1,0 +1,6 @@
+[YOUR API KEY HERE]
+
+Instructions:
+1. Get your API key from: https://aistudio.google.com/app/apikey
+2. Replace this content with your actual API key
+3. Keep this file secure and never share it publicly

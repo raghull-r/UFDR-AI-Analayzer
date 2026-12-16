@@ -1,0 +1,103 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Secrets and local credential-bearing configuration
+.env
+.env.*
+!.env.example
+!.env.template
+/config.py
+/apikey.txt
+/.streamlit/secrets.toml
+*.local.py
+*.pem
+*.p12
+*.pfx
+*.key
+credentials.json
+service-account*.json
+
+# Local SQLite databases and SQLite journal files
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Private evidence, imported uploads, and generated evidence-bearing output
+/uploads/
+/imported_cases/
+/case_data/
+/evidence/
+/investigation_data/
+/reports/
+/analysis.txt
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.swp
+*.swo
+*~
+
+# Build and packaging output
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+wheels/
+*.egg-info/
+.installed.cfg
+MANIFEST
+
+# IDE and editor files
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+*.code-workspace
+
+# Operating system files
+.DS_Store
+._*
+.Spotlight-V100/
+.Trashes/
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Notebook and tool caches
+.ipynb_checkpoints/
+.cache/
+.streamlit/cache/
+
+# Keep .streamlit/config.toml, screenshots/, and the synthetic fake_ufdr/
+# test dataset available for source control.
